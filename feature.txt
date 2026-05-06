@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 lab 4
+=======
+feature.txt
+>>>>>>> bae4437ad3d7a4643a889d1a8fcc2a7168385cd6
